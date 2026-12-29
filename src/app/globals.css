@@ -1,0 +1,98 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-cream: #F8F1E7;
+  --color-cream-soft: #FDF9F2;
+  --color-card: #F1EBDD;
+  --color-sage-card: #EEF1E8;
+  --color-border-warm: #E2DACB;
+  --color-forest: #123C28;
+  --color-forest-dark: #0C2D20;
+  --color-accent-green: #5D8D42;
+  --color-lime: #C5E96B;
+  --color-ink: #171B16;
+  --color-ink-muted: #62645B;
+
+  --font-serif: var(--font-playfair), "Playfair Display", Georgia, serif;
+  --font-sans: var(--font-inter), "Inter", "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-display: var(--font-jakarta), "Plus Jakarta Sans", "Inter", system-ui, sans-serif;
+}
+
+:root {
+  color-scheme: light;
+  --bg-primary: #F8F1E7;
+  --bg-secondary: #FDF9F2;
+  --forest: #123C28;
+  --forest-dark: #0C2D20;
+  --accent-green: #5D8D42;
+  --lime: #C5E96B;
+  --text-primary: #171B16;
+  --text-secondary: #62645B;
+  --card-bg: #F1EBDD;
+  --border-color: #E2DACB;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  overflow-x: clip;
+}
+
+body {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Subtle organic ambient sway for decorative leaves (disabled under reduced motion) */
+@keyframes leaf-sway {
+  0%, 100% {
+    transform: rotate(0deg) translate3d(0, 0, 0);
+  }
+  50% {
+    transform: rotate(1.2deg) translate3d(2px, 1px, 0);
+  }
+}
+
+.animate-leaf-sway {
+  animation: leaf-sway 7s ease-in-out infinite;
+  transform-origin: top center;
+}
+
+/* Gentle subtle grain/paper depth on the cream background */
+.paper-grain {
+  background-image:
+    radial-gradient(rgba(18, 60, 40, 0.025) 1px, transparent 0),
+    radial-gradient(rgba(23, 27, 22, 0.018) 1px, transparent 0);
+  background-size: 28px 28px;
+  background-position: 0 0, 14px 14px;
+}
+
+/* Custom subtle editorial scrollbar */
+::-webkit-scrollbar {
+  width: 9px;
+}
+::-webkit-scrollbar-track {
+  background: #F8F1E7;
+}
+::-webkit-scrollbar-thumb {
+  background: #CFC6B4;
+  border-radius: 999px;
+  border: 2px solid #F8F1E7;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #123C28;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-leaf-sway {
+    animation: none !important;
+  }
+}

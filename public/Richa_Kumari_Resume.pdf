@@ -1,0 +1,91 @@
+%PDF-1.4
+1 0 obj << /Type /Catalog /Pages 2 0 R >> endobj
+2 0 obj << /Type /Pages /Kids [3 0 R] /Count 1 >> endobj
+3 0 obj << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >> endobj
+4 0 obj << /Type /Font /Subtype /Type1 /BaseFont /Helvetica >> endobj
+5 0 obj << /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >> endobj
+6 0 obj << /Length 3602 >> stream
+0.07 0.24 0.16 rg
+54 718 m 558 718 l 1.2 w 0.07 0.24 0.16 RG S
+0.07 0.24 0.16 rg
+BT /F2 22 Tf 54 745 Td (Richa Kumari \\(RK.\\)) Tj ET
+0.09 0.11 0.09 rg
+BT /F1 11 Tf 54 725 Td (Data Scientist | ML Engineer | Problem Solver  |  Nagpur, Maharashtra, India) Tj ET
+0.09 0.11 0.09 rg
+BT /F1 9 Tf 54 708 Td (Note: Remaining placeholders are kept editable until verified details are provided.) Tj ET
+0.07 0.24 0.16 rg
+BT /F2 13 Tf 54 678 Td (SUMMARY) Tj ET
+0.09 0.11 0.09 rg
+BT /F1 10 Tf 54 661 Td (B.Tech student and aspiring Data Scientist & AI developer, passionate about turning real-world data into) Tj ET
+0.09 0.11 0.09 rg
+BT /F1 10 Tf 54 647 Td (actionable insights and intelligent solutions. Enjoys end-to-end projects from data processing and modeling) Tj ET
+0.09 0.11 0.09 rg
+BT /F1 10 Tf 54 633 Td (to building scalable applications and dashboards.) Tj ET
+0.07 0.24 0.16 rg
+BT /F2 13 Tf 54 603 Td (EDUCATION) Tj ET
+0.09 0.11 0.09 rg
+BT /F2 10.5 Tf 54 586 Td (B.Tech in Engineering) Tj ET
+0.09 0.11 0.09 rg
+BT /F1 10 Tf 54 572 Td (Swaminarayan Siddhanta Institute of Technology \\(SSIT\\), Nagpur | Affiliated to DBATU) Tj ET
+0.09 0.11 0.09 rg
+BT /F1 10 Tf 54 558 Td (Sept 2025 - July 2029  |  CGPA: 7.8) Tj ET
+0.09 0.11 0.09 rg
+BT /F1 10 Tf 54 544 Td (Relevant Coursework: Data Structures & Algorithms \\(DSA\\), OOP, DBMS, Discrete Mathematics) Tj ET
+0.07 0.24 0.16 rg
+BT /F2 13 Tf 54 514 Td (TECHNICAL SKILLS) Tj ET
+0.09 0.11 0.09 rg
+BT /F1 10 Tf 54 497 Td (Programming & Querying: Python, SQL) Tj ET
+0.09 0.11 0.09 rg
+BT /F1 10 Tf 54 482 Td (Data Analysis & Visualization: Pandas, NumPy, Power BI, Tableau, Matplotlib, Seaborn) Tj ET
+0.09 0.11 0.09 rg
+BT /F1 10 Tf 54 467 Td (Machine Learning & Deep Learning: scikit-learn, TensorFlow, PyTorch, Predictive Modeling) Tj ET
+0.09 0.11 0.09 rg
+BT /F1 10 Tf 54 452 Td (Databases & Cloud: PostgreSQL, MySQL, BigQuery, GCP, AWS) Tj ET
+0.09 0.11 0.09 rg
+BT /F1 10 Tf 54 437 Td (Backend & Dev Tools: FastAPI, Flask, REST APIs, Git, GitHub) Tj ET
+0.07 0.24 0.16 rg
+BT /F2 13 Tf 54 407 Td (FEATURED PROJECTS) Tj ET
+0.09 0.11 0.09 rg
+BT /F2 10.5 Tf 54 390 Td (1. ER Bed-Turnover & Hospital Diversion Predictor) Tj ET
+0.09 0.11 0.09 rg
+BT /F1 9.5 Tf 54 376 Td (Predicts bed turnover and diversion risk from ER data to support hospital operations and patient routing.) Tj ET
+0.09 0.11 0.09 rg
+BT /F1 9 Tf 54 363 Td (Tech: Python, Pandas, Scikit-learn, FastAPI, PostgreSQL) Tj ET
+0.09 0.11 0.09 rg
+BT /F2 10.5 Tf 54 342 Td (2. Mule-Account & UPI Velocity Fraud Graph) Tj ET
+0.09 0.11 0.09 rg
+BT /F1 9.5 Tf 54 328 Td (Detects mule-account patterns using graph analytics on UPI transactions.) Tj ET
+0.09 0.11 0.09 rg
+BT /F1 9 Tf 54 315 Td (Tech: Python, SQL, BigQuery, PyTorch, Matplotlib) Tj ET
+0.09 0.11 0.09 rg
+BT /F2 10.5 Tf 54 294 Td (3. Perishable Produce Spoilage & Cold-Chain Route Optimizer) Tj ET
+0.09 0.11 0.09 rg
+BT /F1 9.5 Tf 54 280 Td (Predicts spoilage risk and optimizes delivery routes for perishable goods.) Tj ET
+0.09 0.11 0.09 rg
+BT /F1 9 Tf 54 267 Td (Tech: Python, SciPy, MySQL, Power BI, Flask) Tj ET
+0.07 0.24 0.16 rg
+BT /F2 13 Tf 54 237 Td (EXPERIENCE & ACHIEVEMENTS) Tj ET
+0.09 0.11 0.09 rg
+BT /F1 10 Tf 54 220 Td (- 5+ Hackathons Participated) Tj ET
+0.09 0.11 0.09 rg
+BT /F1 10 Tf 54 205 Td (- Open-source / Certification \\(e.g., Google Cloud, Microsoft\\) - Year) Tj ET
+0.07 0.24 0.16 rg
+BT /F2 13 Tf 54 175 Td (LINKS & CONTACT) Tj ET
+0.09 0.11 0.09 rg
+BT /F1 9.5 Tf 54 158 Td (LinkedIn: https://www.linkedin.com/in/richa-kumari-04676a397/) Tj ET
+0.09 0.11 0.09 rg
+BT /F1 9.5 Tf 54 144 Td (Email: [Insert]  |  GitHub: [Insert]) Tj ET
+endstream endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000000321 00000 n 
+0000000396 00000 n 
+trailer << /Size 7 /Root 1 0 R >>
+startxref
+4050
+%%EOF
